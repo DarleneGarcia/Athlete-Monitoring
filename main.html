@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Athlete Monitoring System</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background: linear-gradient(135deg, #71b7e6, #9b59b6);
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .wrapper {
+      text-align: center;
+    }
+
+    .title {
+      font-size: 35px;
+      font-weight: 600;
+      color: white;
+      margin-bottom: 50px;
+    }
+
+    .container {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .container button {
+      margin: 15px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      background: linear-gradient(135deg, #71b7e6, #9b59b6);
+      color: white;
+      cursor: pointer;
+      font-size: 17px;
+      font-weight: 500;
+      font-family: 'Poppins';
+    }
+
+    .container button:hover {
+      opacity: 0.9;
+      background: linear-gradient(-135deg, #71b7e6, #9b59b6);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="title">Athlete Monitoring System</div>
+    <div class="container">
+      <button onclick="window.location.href='http://127.0.0.1/Athlete_System/athlete.html?gender=on#'">Athlete</button>
+      <button onclick="window.location.href='plays.html'">Plays</button>
+      <button onclick="window.location.href='http://127.0.0.1/Athlete_System/sports.html?sporttyper=on#'">Sport</button>
+    </div>
+  </div>
+</body>
+</html>

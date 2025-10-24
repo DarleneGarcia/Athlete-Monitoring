@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Sport</title>
+  <link rel="stylesheet" href="style.css?v=1.0.3">
+  
+</head>
+<body>
+  <div class="back-btn"> 
+    <input type="button" id="back" value="Back">
+  </div>
+  <div class="container">
+    <!-- Title section -->
+    <div class="title">Sports</div>
+    <div class="content">
+
+      <form action="#">
+        <div class="user-details">
+            <!-- Input for Sports ID -->
+          <div class="input-box">
+            <span class="details">Sports ID</span>
+            <input id="sportid" type="text" placeholder="Enter the Sports ID" required>
+          </div>
+          <!-- Input for Sports Name -->
+          <div class="input-box">
+            <span class="details">Sports Name</span>
+            <input id="sportname" type="text" placeholder="Enter the sports name" required>
+          </div>
+          <!-- Input for Description  -->
+           <div class="input-box">
+            <span class="details">Description</span>
+            <input id="sportdes" placeholder="Enter the sports description" required>
+          </div>
+        </div>
+        <div id ="sporttype" class="type-details">
+          <!-- Radio buttons for Sports Type selection -->
+          <input type="radio" name="type" id="dot-1">
+          <input type="radio" name="type" id="dot-2">
+          <input type="radio" name="type" id="dot-3">
+          <span class="type-title">Sports Type</span>
+          <div class="category">
+            <!-- Label for individual -->
+            <label for="dot-1">
+              <span class="dot one"></span>
+              <span class="sporttype">Individual Sports</span>
+            </label>
+            <!-- Label for Dual -->
+            <label for="dot-2">
+              <span class="dot two"></span>
+              <span class="sporttype">Dual Sports</span>
+            </label>
+            <!-- Label for Team -->
+            <label for="dot-3">
+              <span class="dot three"></span>
+              <span class="sporttype">Team Sports</span>
+            </label>
+          </div>
+        </div>
+        <!-- Submit button -->
+        <div class="button">
+          <input type="button" id="saves" value="save">
+          <input type="button" id="deletes" value="delete">
+          <input type="button" id="updates" value="update">
+          <input type="button" id="displays" value="display">
+
+        </div>
+      </form>
+    </div>
+  </div>
+  <script src="sports.js?v=1.0.2"></script>
+</body>
+</html>

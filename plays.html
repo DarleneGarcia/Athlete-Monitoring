@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <title>Plays</title>
+  <link rel="stylesheet" href="style.css?v=1.0.3">
+</head>
+<body>
+  <div class="back-btn"> 
+    <input type="button" id="back" value="Back">
+  </div>
+  <div class="main-container">
+    <div class="container">
+      <div class="title">Plays</div>
+      <div class="content">
+        <form id="playsForm" action="#">
+          <div class="user-details">
+            <div class="input-box">
+              <label for="idnumber">Athlete Name</label>
+              <select id="idnumber" required>
+                  <option value="">--Select Athlete--</option>
+              </select>
+            </div>
+            <div class="input-box">
+              <label for="sportid">Sport Name</label>
+              <select id="sportid" required>
+                  <option value="">--Select Sport--</option>
+              </select>
+            </div>
+            <div class="user-details">
+            <!-- Input for Event Name -->
+            <div class="input-box">
+              <span class="details">Event Name</span>
+              <input id="eventname" type="text" placeholder="Enter the event name" required>
+            </div>
+            <!-- Input for Coach -->
+            <div class="input-box">
+              <span class="details">Coach</span>
+              <input id="coach" type="text" placeholder="Enter your coach" required>
+            </div>
+            <!-- Input for Rank -->
+            <div class="input-box">
+              <span class="details">Rank</span>
+              <input id="rank" type="text" placeholder="Enter your rank" required>
+            </div>
+            <!-- Input for Remarks -->
+            <div class="input-box">
+              <span class="details">Remarks</span>
+              <input id="remarks" type="text" placeholder="Enter remarks" required>
+            </div>
+            <!-- Input for School Year -->
+            <div class="input-box">
+              <span class="details">School Year</span>
+                <select name="School" id="schoolyr">  
+                  <option value="">--Select School Year--</option>  
+                  <option value="22-23">2022-2023</option>  
+                  <option value="23-24">2023-2024</option>  
+                  <option value="24-25">2024-2025</option>
+                </select>
+            </div>
+          </div>
+          <div id ="semester" class="semester-details plays-semester">
+            <!-- Radio buttons for semester selection -->
+            <input type="radio" name="semester" id="dot-4">
+            <input type="radio" name="semester" id="dot-5">
+            <span class="semester-title">Select Term:</span>
+            <div class="category">
+              <!-- Label for First -->
+              <label for="dot-4">
+                <span class="dot four"></span>
+                <span class="first">First Semester</span>
+              </label>
+              <!-- Label for Second -->
+              <label for="dot-5">
+                <span class="dot five"></span>
+                <span class="second">Second Semester</span>
+              </label>
+            </div>
+          </div>
+          </div>
+          <div class="buttonn">
+            <input type="button" id="savep" value="Save">
+            <input type="button" id="updatep" value="Update">
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div id="table-wrapper">
+      <table id="display_table">
+        <thead>
+          <tr>
+            <th>Plays ID</th>
+            <th>ID Number</th>
+            <th>Sport ID</th>
+            <th>Event Name</th>
+            <th>Coach</th>
+            <th>Rank</th>
+            <th>Remarks</th>
+            <th>School Year</th>
+            <th>Semester</th>
+          </tr>
+        </thead>
+        <tbody id="athlete_performance">
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="plays.js?v=1.0.2"></script>
+</body>
+<style>
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f1f1f1;
+  }
+
+  .main-container {
+    width: 100%;
+    display: block;
+  }
+  .container{
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  }
+
+  #table-wrapper {
+    margin-top: 30px;
+    margin: 20px auto;
+    width: 90%;
+    overflow-x: auto;
+    padding: 20px;
+    background-color: #fdfdfd;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+  }
+
+  #display_table {
+    border-collapse: collapse ;
+    width: 100%;
+    text-align: left;
+    background-color: white;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    z-index: 2;
+    left: 50%;
+    top: 50%;
+    border-collapse: collapse;
+    border-spacing: 0;
+    box-shadow: 0 2px 15px rgba(64,64,64,.7);
+    border-radius: 12px;
+  }
+
+  td, th {
+    padding: 15px 20px;
+    text-align: center;
+  }
+
+  th {
+    background-color: #9b59b6;
+    color: #fafafa;
+    font-family: 'Open Sans', Sans-serif;
+    font-weight: 200;
+    text-transform: uppercase;
+  }
+
+  tr {
+    width: 100%;
+    background-color: #fafafa;
+    font-family: 'Montserrat', sans-serif;
+  }
+
+  tr:nth-child(even) {
+    background-color: #eeeeee;
+  }
+</style>

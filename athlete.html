@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Athlete</title>
+  <link rel="stylesheet" href="style.css?v=1.0.3">
+  
+</head>
+<body>
+  <div class="back-btn"> 
+    <input type="button" id="back" value="Back">
+  </div>
+  <div class="container">
+    <!-- Title section -->
+    <div class="title">Athlete</div>
+    <div class="content">
+      <!-- Registration form -->
+      <form action="#">
+        <div class="user-details">
+            <!-- Input for Student ID -->
+          <div class="input-box">
+            <span class="details">Student ID</span>
+            <input id="idnumber" type="text" placeholder="Enter your id" required>
+          </div>
+          <!-- Input for First Name -->
+          <div class="input-box">
+            <span class="details">First Name</span>
+            <input id="firstname" type="text" placeholder="Enter your first name" required>
+          </div>
+          <!-- Input for Middle Name -->
+          <div class="input-box">
+            <span class="details">Middle Name</span>
+            <input id="middlename" type="text" placeholder="Enter your middle name" required>
+          </div>
+          <!-- Input for Last Name -->
+          <div class="input-box">
+            <span class="details">Last Name</span>
+            <input id="lastname" type="text" placeholder="Enter your last name" required>
+          </div>
+          <!-- Input for Address -->
+          <div class="input-box">
+            <span class="details">Address</span>
+            <input id="address" type="text" placeholder="Enter your address" required>
+          </div>
+          <!-- Input for Course -->
+          <div class="input-box">
+            <span class="details">Course</span>
+            <input id="course" type="text" placeholder="Enter your course" required>
+          </div>
+          <!-- Input for Year Level -->
+          <div class="input-box">
+            <span class="details">Year Level</span>
+            <input id="yearlevel" type="text" placeholder="Enter your year level" required>
+          </div>
+          <div class="input-box">
+            <label>Birth Date</label>
+            <input id="bdate" type="date" placeholder="Enter birth date" required />
+          </div>
+        </div>
+        <div id ="gender" class="gender-details">
+          <!-- Radio buttons for gender selection -->
+          <input type="radio" name="gender" id="dot-1">
+          <input type="radio" name="gender" id="dot-2">
+          <input type="radio" name="gender" id="dot-3">
+          <span class="gender-title">Gender</span>
+          <div class="category">
+            <!-- Label for Male -->
+            <label for="dot-1">
+              <span class="dot one"></span>
+              <span class="gender">Male</span>
+            </label>
+            <!-- Label for Female -->
+            <label for="dot-2">
+              <span class="dot two"></span>
+              <span class="gender">Female</span>
+            </label>
+            <!-- Label for Prefer not to say -->
+            <label for="dot-3">
+              <span class="dot three"></span>
+              <span class="gender">Prefer not to say</span>
+            </label>
+          </div>
+        </div>
+        <!-- Submit button -->
+          <div class="button">
+            <input type="button" id="save" value="save">
+            <input type="button" id="delete" value="delete">
+            <input type="button" id="update" value="update">
+            <input type="button" id="display" value="display">
+          </div>
+      </form>
+
+    </div>
+  </div>
+  <script src="athlete.js?v=1.0.2"></script> 
+</body>
+</html>
